@@ -1,0 +1,272 @@
+@font-face {
+    font-family: "EB Garamond Variable";
+    src: url("EBGaramond-VariableFont_wght.ttf") format("truetype");
+    font-weight: 400 700;
+}
+
+body {
+    font-family: "EB Garamond Variable", serif;
+    margin: 0;
+    padding: 0 60px 0 60px;
+    background-color: #88E2E8;
+    color: #07004b;
+    text-align: left;
+}
+h1 {
+    margin: 50px 0 10px 0;
+    font-size: 4rem;
+}
+
+h3 {
+    margin: 0; 
+    font-size: 2rem;
+}
+
+p {
+    margin: 10px 0;
+    font-size: 1rem;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+
+blockquote {
+  font-family: "EB Garamond Variable", serif;
+  color: #223340;
+  margin: 0;
+  line-height: 1.6;
+}
+
+button.boton {
+  background-color: #223340;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button.boton:hover {
+  background-color: #07004b;
+}
+/* ===== 项目切换大框 ===== */
+.quote-box {
+  border: 2px solid #ffffff;
+  border-radius: 40px;
+  background-color: #b4ecf0;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* 隐藏真正的单选框，只显示 label 按钮 */
+.tab-buttons input {
+  display: none;
+}
+
+/* 按钮栏 */
+.tab-buttons {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+/* 每个切换按钮 */
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #b4ecf0;
+  color: #113338;
+  user-select: none;
+}
+
+/* 三个按钮连在一起，左右两端圆角 */
+label[for="r1"] {
+  border-radius: 999px 0 0 999px;
+}
+
+label[for="r3"] {
+  border-radius: 0 999px 999px 0;
+}
+
+/* 选中的按钮变成深色 */
+.quote-box:has(#r1:checked) label[for="r1"],
+.quote-box:has(#r2:checked) label[for="r2"],
+.quote-box:has(#r3:checked) label[for="r3"] {
+  background-color: #113338;
+  color: #ffffff;
+}
+
+/* 内容区域 */
+.tab-content {
+  margin-top: 15px;
+}
+
+/* 所有项目内容默认隐藏 */
+.tab-panel {
+  display: none;
+}
+
+/* 选中哪个按钮，就显示对应的项目 */
+.quote-box:has(#r1:checked) #proyecto1,
+.quote-box:has(#r2:checked) #proyecto2,
+.quote-box:has(#r3:checked) #proyecto3 {
+  display: block;
+}
+
+/* 去掉 blockquote 默认外边距 */
+.tab-panel blockquote {
+  margin: 0;
+}
+
+/* “Abrir proyecto”按钮 */
+.boton {
+  display: inline-block;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #223340;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #d6f6f9;
+}
+
+/* 右上角横向菜单 */
+.menu-superior {
+  display: flex;
+  justify-content: flex-end; /* 靠右 */
+  padding: 1.2rem 2rem 0;
+}
+
+.menu-superior ul {
+  display: flex;
+  align-items: center;
+  list-style: none; /* 去掉小圆点 */
+  margin: 0;
+  padding: 0;
+}
+
+.menu-superior li {
+  padding: 0 1.6rem;
+  border-left: 1px solid rgba(17, 51, 56, 0.35); /* 中间竖线 */
+}
+
+/* 第一个菜单左边不要竖线 */
+.menu-superior li:first-child {
+  border-left: none;
+}
+
+.menu-superior a {
+  font-family: "EB Garamond Variable", serif;
+  font-size: 1.5rem;
+  color: #12343a;
+  text-decoration: none; /* 去掉默认下划线 */
+  padding-bottom: 4px;
+}
+
+/* 当前页面的下划线 */
+.menu-superior a.activo {
+  border-bottom: 2px solid #12343a;
+}
+
+.menu-superior a:hover {
+  opacity: 0.75;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.sobre-container {
+  background-color: #87e0e9; /* 这个是截图的浅蓝底色，你可以换成你自己的颜色 */
+  padding: 40px 50px;
+}
+.sobre-este-sitio {
+  font-size: 4rem;
+  font-style: italic;
+  font-family: "Times New Roman", serif;
+  color: #001452;
+  margin: 0 0 6px 0;
+}
+.subtitulo {
+  font-size: 2rem;
+  font-style: italic;
+  font-family: "Times New Roman", serif;
+  color: #001452;
+  margin: 0 0 26px 0;
+}
+.sobre-texto {
+  border-left: 3px solid #ffffff;
+  padding-left: 22px;
+}
+.sobre-texto p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #003355;
+  margin: 16px 0;
+}
+.tag {
+  display: inline-block;
+  border: 1px solid #112244;
+  border-radius: 999px;
+  padding: 6px 18px;          /* 从 14px 36px 缩小 */
+  font-size: 0.95rem;         /* 从 1.8rem 大幅缩小 */
+  font-family: serif;
+  color: #001452;
+}
+
+.intro {
+  border-left: 3px solid #ffffff;
+  padding-left: 20px;
+
+}
+
+.introtext {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #003355;
+  margin: 16px 0;
+}
+.subtitle-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.subtitle-row h4 {
+  margin: 0;
+}
+
+/* 想让按钮紧贴在文字右边，就用下面这行；不想要就删掉 */
+.subtitle-row .boton {
+  margin-left: auto;
+}
+/* 两列网格容器 */
+.grid-proyecto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* 需要整行展开的板块：01、02、03、06 */
+.bloque-full {
+  grid-column: 1 / -1;
+}
+
+/* 只有 03 加浅色背景，用来突出 */
+.bloque-03 {
+  background: rgba(255, 255, 255, 0.521);
+  border-radius: 20px;
+  padding: 24px;
+}
+
+/* 手机屏幕下全部变成一列 */
+@media (max-width: 720px) {
+  .grid-proyecto {
+    grid-template-columns: 1fr;
+  }
+}
+
