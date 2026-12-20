@@ -270,3 +270,85 @@ img {
   }
 }
 
+
+/* ===== 板块：portfolio en PDF ===== */
+.pdf-section {
+  margin: 34px 20px 26px;
+}
+
+.pdf-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  background-color: #b4ecf0;
+  border: 2px solid #ffffff;
+  border-radius: 40px;
+  padding: 34px 42px;
+}
+
+.pdf-title {
+  font-size: 2.6rem;
+  margin: 14px 0 10px 0;
+  color: #07004b;
+  line-height: 1.15;
+}
+
+.pdf-text {
+  max-width: 54ch;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #003355;
+  margin: 0;
+}
+
+.pdf-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  flex: none;
+}
+
+.boton-descarga {
+  background-color: #223340;
+  color: #ffffff;
+  font-size: 1.05rem;
+  padding: 13px 28px;
+  text-decoration: none;
+}
+
+.boton-descarga:hover {
+  background-color: #07004b;
+  color: #ffffff;
+}
+
+.boton-abrir {
+  background-color: #ffffff;
+  color: #223340;
+  font-size: 1rem;
+  padding: 11px 26px;
+  text-decoration: none;
+  border: 1px solid rgba(17, 51, 56, 0.35);
+}
+
+.boton-abrir:hover {
+  background-color: #d6f6f9;
+}
+
+.pdf-meta {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.85rem;
+  color: #113338;
+  opacity: 0.8;
+}
+
+@media (max-width: 720px) {
+  .pdf-card {
+    padding: 26px 22px;
+  }
+  .pdf-title {
+    font-size: 2rem;
+  }
+}
